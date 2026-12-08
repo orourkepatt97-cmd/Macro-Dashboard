@@ -1,8 +1,10 @@
 {
-  "run_at": "2026-12-01T10:08:13+00:00",
-  "passed": 303,
-  "failed": 0,
+  "run_at": "2026-12-08T07:15:17+00:00",
+  "passed": 300,
+  "failed": 1,
   "known": 5,
-  "ok": true,
-  "failing_checks": []
+  "ok": false,
+  "failing_checks": [
+    "FX BRL: raw spot fetched for recomputation"
+  ]
 }
